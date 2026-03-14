@@ -18,4 +18,4 @@ which factors influenced survival.
 3. Key Insights
 - Women had higher survival rates than men
 - First class passengers survived more often
-- Higher fare passengers had better survival probability
+- Higher fare passengers had better survival probability 
